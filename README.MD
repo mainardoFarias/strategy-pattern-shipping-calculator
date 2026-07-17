@@ -68,7 +68,7 @@ No pacote `legacy/`, o cálculo dependia de múltiplas condicionais para determi
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/mainardoFarias/shipping-calculator.git
+   git clone https://github.com/mainardoFarias/strategy-pattern-shipping-calculator.git
    ```
 2. Navegue até a pasta do projeto:
    ```bash
